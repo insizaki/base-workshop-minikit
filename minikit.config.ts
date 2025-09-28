@@ -10,18 +10,18 @@ const ROOT_URL =
  */
 export const minikitConfig = {
   accountAssociation: {
-    header: "",
-    payload: "",
-    signature: "",
+    header: "eyJmaWQiOjEzNTYwNDQsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwYTFkM0I4YmU3Zjc1MmFDNzI3ZDE2OGRiQTQzRDYzNDlBODk0ZGU0In0",
+    payload: "eyJkb21haW4iOiJiYXNlLXdvcmtzaG9wLW1pbmlraXQudmVyY2VsLmFwcCJ9",
+    signature: "MHg2MDUyM2ZkNGJmYWE1NTQ1ZDI0N2FkMzFkNWU2MmM0YjU4MDFmOTQ1M2VmNmJjNWE4NjIzYTA0OGRjMjljNjZiNGNiNDAxY2I3MjVmMThjOGZkNzU1YWE3ZWQ0YTc4ZWRkMjQyOTBhZGNhMDk1NDVlZTA3ODc3ZWEwMmRlZTI0ZjFj",
   },
   baseBuilder: {
-    allowedAddresses: [],
+    allowedAddresses: ["0x39Fad1764fF39Ba76a40Ff630e416F440787CE46"],
   },
   miniapp: {
     version: "1",
     name: " minikit-app",
-    subtitle: "",
-    description: "",
+    subtitle: "base-minikit",
+    description: "base-workshop-minikit",
     screenshotUrls: [],
     iconUrl: `${ROOT_URL}/icon.png`,
     splashImageUrl: `${ROOT_URL}/splash.png`,
